@@ -1,2 +1,2 @@
 # ai_resume_analyzer
-AI Resume Analyzer
+AI Resume Builder with Job Match
